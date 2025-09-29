@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <table>
+        <thead>
+            <tr>
+                <th>Name
+                    <span class="arrows">
+                        <button onclick='sortby("name")'>↑</button>
+                        <button onclick="sortby('name','string',false)">↓</button>
+                    </span>
+                </th>
+                <th>Position
+                    <span class="arrows">
+                        <button onclick='sortby("position")'>↑</button>
+                        <button onclick="sortby('position','string',false)">↓</button>
+                    </span>
+                </th>
+                <th>Office
+                    <span class="arrows">
+                        <button onclick='sortby("office")'>↑</button>
+                        <button onclick="sortby('office','string',false)">↓</button>
+                    </span>
+                </th>
+                <th>Age
+                    <span class="arrows">
+                        <button onclick='sortby("age", "number")'>↑</button>
+                        <button onclick="sortby('age','number',false)">↓</button>
+                    </span>
+                </th>
+                <th>Start date
+                    <span class="arrows">
+                        <button onclick='sortby("startDate")'>↑</button>
+                        <button onclick="sortby('startDate','string',false)">↓</button>
+                    </span>
+                </th>
+            </tr>
+        </thead>
+        <tbody id="table-body">
+
+        </tbody>
+    </table>
+
+    <div id="linked-list-visualization">
+        <h2>Linked List Visualization</h2>
+        <div style="margin-bottom:10px;">
+            <input type="text" id="ll-value" placeholder="Value">
+            <button onclick="appendNode()">Append</button>
+            <button onclick="prependNode()">Prepend</button>
+            <button onclick="deleteNode()">Delete</button>
+        </div>
+        <div id="ll-list"></div>
+    </div>
+    
+    <script src="script.js"></script>
+    <script src="script2.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form id="userForm">
+        <label>
+            Name:
+            <input type="text" id="name" name="name" required>
+        </label><br>
+        <label>
+            Email:
+            <input type="email" id="email" name="email" required>
+        </label><br>
+        <label>
+            City:
+            <select id="city" name="city" required>
+                <option value="">Select City</option>
+                <option value="Cairo">Cairo</option>
+                <option value="Alexandria">Alexandria</option>
+                <option value="Giza">Giza</option>
+            </select>
+        </label><br>
+        <button type="submit">Submit</button>
+    </form>
+    <div id="result"></div>
+    <script>
+    document.getElementById('userForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        const name = document.getElementById('name').value;
+        const email = document.getElementById('email').value;
+        const city = document.getElementById('city').value;
+        const resultDiv = document.getElementById('result');
+        resultDiv.innerHTML = '';
+        ['Name: ' + name, 'Email: ' + email, 'City: ' + city].forEach(function(text) {
+            const div = document.createElement('div');
+            div.textContent = text;
+            resultDiv.appendChild(div);
+        });
+    });
+    </script>
+</body>
+</html>

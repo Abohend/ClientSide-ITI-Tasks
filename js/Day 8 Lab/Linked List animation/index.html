@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <div id="linked-list-visualization">
+      <h2>Linked List Visualization</h2>
+      <div style="margin-bottom: 10px">
+        <input type="text" id="ll-value" placeholder="Value" />
+        <input
+          type="text"
+          id="ll-prev-value"
+          placeholder="Previous Value (For Insert)"
+        />
+        <button onclick="appendNode()">Append</button>
+        <button onclick="prependNode()">Prepend</button>
+        <button onclick="deleteNode()">Delete</button>
+        <button onclick="insertNode()">Insert</button>
+        <button onclick="popNode()">Pop</button>
+      </div>
+      <div id="ll-list"></div>
+    </div>
+  </body>
+</html>

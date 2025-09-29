@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register</title>
+  </head>
+  <body align="center" bgcolor="wheat">
+    <h1>Register</h1>
+    <form action="./thankyou.html">
+      <div>
+        <label for="fn">First Name</label>
+        <input type="text" name="First Name" id="fn" required />
+        &nbsp; &nbsp;
+        <label for="ln">Last Name</label>
+        <input type="text" name="Last Name" id="ln" required />
+      </div>
+      <br />
+      <div>
+        <label for="email">Email</label>
+        <input type="email" name="Email" id="email" />
+      </div>
+      <br />
+      <div>
+        <label for="ps">Password</label>
+        <input type="password" name="Password" id="ps" />
+        &nbsp;&nbsp;
+        <label for="rps">Repeat Password</label>
+        <input type="password" name="Repeat Password" id="rps" />
+      </div>
+      <br />
+      <div>
+        <label for="bd">Birth Date</label>
+        <input type="date" name="Date" id="bd" />
+      </div>
+      <br />
+      <div>
+        <label for="profile">User Picture</label>
+        <input type="file" name="User Picture" id="profile" />
+      </div>
+      <br />
+      <div>
+        <label>Gender</label>
+        <br />
+        <input type="radio" name="gender" id="male" />
+        <label for="male">Male</label>
+        <br />
+        <input type="radio" name="gender" id="female" />
+        <label for="female">Female</label>
+      </div>
+      <br />
+      <div>
+        <label for="Faculty">Faculty</label>
+        <select name="Faculty" id="fc">
+          <option value="eng">Engineering</option>
+          <option value="cs">Computer Science</option>
+        </select>
+      </div>
+      <br />
+      <div>
+        <label>Interests</label> <br />
+        <input type="checkbox" name="interest" id="programming" />
+        <label for="programming">Programming</label> <br />
+        <input type="checkbox" name="interest" id="reading" />
+        <label for="reading">Reading</label> <br />
+        <input type="checkbox" name="interest" id="swimming" />
+        <label for="swimming">Swimming</label>
+      </div>
+      <br />
+      <div>
+        <label for="ta">About you</label><br />
+        <textarea id="ta"></textarea>
+      </div>
+      <div>
+        <input type="checkbox" id="agreement" />
+        <label for="agreement">I agreed to terms and conditions</label>
+      </div>
+      <br />
+      <div>
+        <input type="submit" value="submit" /> &nbsp; &nbsp;
+        <input type="reset" value="reset" />
+      </div>
+    </form>
+  </body>
+</html>

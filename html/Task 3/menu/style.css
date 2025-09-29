@@ -1,0 +1,19 @@
+ul {
+    padding: 5px;
+    list-style: none;
+    background-color: #101010;
+    border: 2px solid darkred;
+}
+
+li {
+    padding: 7px;
+}
+
+li:hover {
+    background-color: darkred;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}

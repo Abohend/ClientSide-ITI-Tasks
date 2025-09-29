@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>8</title>
+    <style>
+        .slider{
+            width: 150px;
+            height: 100px;
+            border: 1px solid gold;
+            margin: 2px auto;
+        }
+        .btns {
+            display: flex;
+            justify-content: center;
+            margin-top: 10px;
+        }
+        button {
+            margin: 0 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="slider">
+        <img width=150  src="" alt="image">
+    </div>
+    <div class="btns">
+        <button id="previous">⏮</button>
+        <button id="next">⏭</button>
+        <button id="start">▶</button>
+        <button id="stop">⏸</button>
+    </div>
+    <script>
+        var imgLinks = [
+            "https://images.pexels.com/photos/1088614/pexels-photo-1088614.jpeg",
+            "https://images.pexels.com/photos/1037995/pexels-photo-1037995.jpeg",
+            "https://images.pexels.com/photos/1500610/pexels-photo-1500610.jpeg"
+        ];
+        image = document.querySelector('img');
+        imageIndex = 0;
+        image.src = imgLinks[imageIndex];
+        function alternateImage() {
+            imageIndex = (imageIndex + 1) % imgLinks.length;
+            image.src = imgLinks[imageIndex];
+        }
+        intervalId = setInterval(alternateImage, 3000);
+        nextBtn = document.getElementById('next');
+        previousBtn = document.getElementById('previous');
+        startBtn = document.getElementById('start');
+        stopBtn = document.getElementById('stop');
+
+        nextBtn.onclick = alternateImage;
+        previousBtn.onclick = function() {
+            imageIndex = (imageIndex - 1 + imgLinks.length) % imgLinks.length;
+            image.src = imgLinks[imageIndex];
+        }
+        
+        stopBtn.onclick = function() {
+            clearInterval(intervalId);
+            intervalId = null;
+        }
+
+        startBtn.onclick = function() {
+            if (!intervalId) {
+                intervalId = setInterval(alternateImage, 3000);
+            }
+        }
+
+        
+    </script>
+</body>
+</html>

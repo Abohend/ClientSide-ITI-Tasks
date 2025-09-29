@@ -1,0 +1,84 @@
+* {
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background-color:darkslategrey;
+}
+
+button {
+    padding: 0;
+    margin: 0;
+    border: none;
+    background: transparent;
+    margin-left: 0.4rem;
+    color: goldenrod;
+}
+
+th, td {
+    padding: 0.3rem 0.8rem;
+}
+
+#linked-list-visualization {
+    margin-top:40px;
+    text-align: center;
+}
+
+#linked-list-visualization h2 {
+    color: goldenrod;
+}
+
+#ll-list{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.node {
+    padding: 10px 16px;
+    background-color: beige;
+    border-radius: 50%;
+    position: relative;
+}
+
+.arrow {
+    margin: 0 8px;
+}
+
+.node {
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+.node.added {
+    animation: nodeAdded 0.5s ease;
+}
+
+@keyframes nodeAdded {
+    0% {
+        transform: scale(0.5);
+        background-color: lightgreen;
+    }
+    100% {
+        transform: scale(1);
+        background-color: beige;
+    }
+}
+
+.node.removed {
+    animation: nodeRemoved 0.5s ease;
+}
+
+@keyframes nodeRemoved {
+    0% {
+        transform: scale(1);
+        background-color: beige;
+        opacity: 1;
+    }
+    100% {
+        transform: scale(0.5);
+        background-color: lightcoral;
+        opacity: 0;
+    }
+}
+
